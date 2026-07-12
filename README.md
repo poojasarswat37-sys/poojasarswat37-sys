@@ -1,8 +1,24 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,50:0ea5e9,100:5eead4&height=180&text=Pooja%20Saraswat&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Electronics%20%26%20Computer%20Engineering%20Student&descAlignY=68&descSize=18&descColor=ffffff" width="100%"/>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Pooja%20Saraswat-7c3aed?style=for-the-badge&labelColor=0ea5e9" height="50" />
+
+### Electronics & Computer Engineering Student
+**Embedded Systems · IoT · Machine Learning Enthusiast**
 
 <br/>
 
-## 🌀 About Me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pooja-saraswat014)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poojasarswat37@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/poojasarswat37-sys)
+
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-0ea5e9?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=poojasarswat37-sys&color=0ea5e9&style=for-the-badge&label=Profile+Views)
+
+</div>
+
+<br/>
+
+## 🌀 About Me
 
 ---
 
@@ -12,23 +28,25 @@ I write embedded C for real hardware, debug circuits down to the component level
 
 <br/>
 
-## 🌐 Socials:
+## 🧾 Summary
 
 ---
 
-<p>
-<a href="https://linkedin.com/in/pooja-saraswat014" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:poojasarswat37@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/poojasarswat37-sys" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+| | |
+|---|---|
+| **Education** | B.Tech, Electronics & Computer Engineering — Sharad Institute of Technology (CGPA: 8.8/10.0) |
+| **Currently building** | Haptic Glove for the Deaf and Blind — Final Year Project |
+| **Focus areas** | Embedded Systems · IoT · Data Analytics |
+| **Status** | Seeking internships and entry-level roles |
 
-<img src="https://img.shields.io/badge/Open%20to%20Work-0ea5e9?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=poojasarswat37-sys&color=0ea5e9&style=for-the-badge&label=Profile+Views" />
+**Certifications**
+- NPTEL — Introduction to Machine Learning (2026)
+- NPTEL — Mathematical Foundations of Machine Learning (2025)
+- TCS iON — Introduction to Soft Skills (2023)
 
 <br/>
-<br/>
 
-## 💻 Tech Stack:
+## 💻 Tech Stack
 
 ---
 
@@ -57,14 +75,14 @@ I write embedded C for real hardware, debug circuits down to the component level
 
 <br/>
 
-## 🚀 Featured Projects:
+## 🚀 Featured Projects
 
 ---
 
 ### 🛒 Smart Shopping Trolley
 RFID-based automated billing trolley that reduces manual checkout effort through real-time product detection.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Smart-Shopping-Trolley&theme=radical&border_color=0ea5e9" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Smart-Shopping-Trolley&theme=default&border_color=0ea5e9" />
 
 **Tech:** Arduino Uno · EM-18 RFID Reader · Embedded C
 
@@ -75,7 +93,7 @@ RFID-based automated billing trolley that reduces manual checkout effort through
 ### 💳 Credit Card Fraud Detection
 Machine learning model for identifying fraudulent transactions, built and evaluated on the Kaggle credit card fraud dataset.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Credit-Card-Fraud-Detection&theme=radical&border_color=0ea5e9" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Credit-Card-Fraud-Detection&theme=default&border_color=0ea5e9" />
 
 **Tech:** Python · Scikit-learn · Pandas
 
@@ -83,33 +101,28 @@ Machine learning model for identifying fraudulent transactions, built and evalua
 
 <br/>
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 
 ---
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=poojasarswat37-sys&show_icons=true&theme=radical&border_color=0ea5e9&hide_border=false" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojasarswat37-sys&layout=compact&theme=radical&border_color=0ea5e9&hide_border=false" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=poojasarswat37-sys&show_icons=true&theme=default&border_color=0ea5e9&hide_border=false" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojasarswat37-sys&layout=compact&theme=default&border_color=0ea5e9&hide_border=false" width="48%" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=poojasarswat37-sys&theme=radical&border=0ea5e9" width="70%" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=poojasarswat37-sys&theme=radical&no-frame=true&margin-w=10" />
+<img src="https://streak-stats.demolab.com?user=poojasarswat37-sys&theme=default&border=0ea5e9" width="70%" />
 </p>
 
 <br/>
 
-## 🎓 Certifications:
+## 🤝 Connect
 
 ---
 
-- NPTEL — Introduction to Machine Learning (2026)
-- NPTEL — Mathematical Foundations of Machine Learning (2025)
-- TCS iON — Introduction to Soft Skills (2023)
+<div align="center">
 
-<br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pooja-saraswat014)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:poojasarswat37@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5eead4,50:0ea5e9,100:7c3aed&height=100" width="100%"/>
+</div>
