@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:0ea5e9,100:5eead4&height=220&section=header&text=Pooja%20Saraswat&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Electronics%20%26%20Computer%20Engineering%20Student&descAlignY=58&descSize=20&descColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,50:0ea5e9,100:5eead4&height=180&text=Pooja%20Saraswat&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=Electronics%20%26%20Computer%20Engineering%20Student&descAlignY=68&descSize=18&descColor=ffffff" width="100%"/>
 
 <br/>
 
@@ -112,4 +112,4 @@ Machine learning model for identifying fraudulent transactions, built and evalua
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,50:0ea5e9,100:7c3aed&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5eead4,50:0ea5e9,100:7c3aed&height=100" width="100%"/>
