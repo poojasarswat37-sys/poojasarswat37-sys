@@ -1,54 +1,59 @@
 <div align="center">
-<!-- Clean, reliable gradient banner -->
-<img src="https://img.shields.io/badge/Pooja%20Saraswat-Electronics%20%26%20Computer%20Engineering%20Student-7dd3fc?style=for-the-badge&labelColor=0ea5e9" width="100%" height="60px" />
 
-<br/>
-<br/>
+# Pooja Saraswat
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=0ea5e9)
+**Electronics & Computer Engineering Student**
 
-<img src="https://komarev.com/ghpvc/?username=poojasarswat37-sys&color=7dd3fc&style=flat-square&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/poojasarswat37-sys?label=Followers&style=flat-square&color=7dd3fc" />
+Ichalkaranji, Maharashtra, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pooja-saraswat014)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:poojasarswat37@gmail.com)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-0ea5e9?style=flat-square)
 
 </div>
 
 <br/>
 
-## 🧭 About Me
+## About
 
-I am Pooja, an Electronics and Computer Engineering student with a deep fascination for how hardware and intelligence intersect. I don't just want to write firmware; I want to understand how data moves from a physical sensor, through a microcontroller, and into an actionable, intelligent output.
+I'm a final-year Electronics and Computer Engineering student focused on embedded systems, IoT, and hardware prototyping, with hands-on experience in circuit debugging, PCB testing, and firmware development. My work sits at the intersection of hardware and software — designing systems that take real-world sensor input and turn it into meaningful, actionable output.
 
-Whether it is debugging hardware circuits, writing Embedded C, or exploring how machine learning can optimize physical systems, I look at engineering through a complete, system-level lens. Beyond the code, what drives me is building tangible things that bridge the gap between human interaction and hardware limitations—like my current work on haptic assistive technology.
-
----
-
-## 🧾 Overview
-
-```typescript
-const pooja = {
-  title: "Electronics & Computer Engineering Student",
-  location: "Ichalkaranji, India",
-  education: "B.Tech ECE @ Sharad Institute of Technology (CGPA: 8.8/10.0)",
-  currentlyBuilding: "Haptic Glove for the Deaf and Blind (Final Year Project)",
-  certifications: [
-    "NPTEL — Introduction to Machine Learning (2026)",
-    "NPTEL — Mathematical Foundations of Machine Learning (2025)",
-    "TCS iON — Introduction to Soft Skills (2023)"
-  ],
-  status: "Final-year student, transitioning from hardware into data-driven roles",
-  openTo: ["Internships", "Entry-Level Roles", "IoT & Embedded Systems", "Data Analytics"]
-};
-```
+I'm currently building a haptic glove for deaf-blind communication, and expanding into data analytics and machine learning to complement my hardware background.
 
 <br/>
 
-## 🚀 Featured Projects
+## Summary
 
-### 🛒 Smart Shopping Trolley
+| | |
+|---|---|
+| **Education** | B.Tech, Electronics & Computer Engineering — Sharad Institute of Technology (CGPA: 8.8/10.0) |
+| **Currently building** | Haptic Glove for the Deaf and Blind — Final Year Project |
+| **Focus areas** | Embedded Systems · IoT · Data Analytics |
+| **Status** | Seeking internships and entry-level roles |
 
-RFID-based automated billing trolley that reduces manual checkout effort using real-time product detection.
+**Certifications**
+- NPTEL — Introduction to Machine Learning (2026)
+- NPTEL — Mathematical Foundations of Machine Learning (2025)
+- TCS iON — Introduction to Soft Skills (2023)
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Smart-Shopping-Trolley&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+<br/>
+
+## Technical Skills
+
+**Languages** — C · Embedded C · Python
+
+**Hardware & Embedded Systems** — Arduino · 8051 Microcontroller · PCB Debugging · Circuit Testing · Component Soldering
+
+**Tools & Software** — Proteus · Keil uVision · MATLAB · MySQL
+
+**Core Domains** — Embedded Systems · Internet of Things (IoT) · Digital Electronics
+
+<br/>
+
+## Featured Projects
+
+### Smart Shopping Trolley
+RFID-based automated billing trolley that reduces manual checkout effort through real-time product detection.
 
 | Layer | Technology |
 |---|---|
@@ -56,15 +61,10 @@ RFID-based automated billing trolley that reduces manual checkout effort using r
 | Identification | EM-18 RFID Reader |
 | Language | Embedded C |
 
-🔗 [Code](https://github.com/poojasarswat37-sys/Smart-Shopping-Trolley)
+[View Repository](https://github.com/poojasarswat37-sys/Smart-Shopping-Trolley)
 
-<br/>
-
-### 💳 Credit Card Fraud Detection
-
-Machine learning model built to identify fraudulent transactions using classification techniques on the Kaggle dataset.
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=poojasarswat37-sys&repo=Credit-Card-Fraud-Detection&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+### Credit Card Fraud Detection
+Machine learning model for identifying fraudulent transactions, built and evaluated on the Kaggle credit card fraud dataset.
 
 | Layer | Technology |
 |---|---|
@@ -72,62 +72,22 @@ Machine learning model built to identify fraudulent transactions using classific
 | Libraries | Scikit-learn, Pandas |
 | Domain | Machine Learning / Fraud Analytics |
 
-🔗 [Code](https://github.com/poojasarswat37-sys/Credit-Card-Fraud-Detection)
+[View Repository](https://github.com/poojasarswat37-sys/Credit-Card-Fraud-Detection)
 
 <br/>
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=c,python&theme=dark)
-
-**Hardware & Embedded**
-
-![Skills](https://skillicons.dev/icons?i=arduino&theme=dark)
-
-`Embedded C` `8051 Microcontroller` `PCB Debugging` `Circuit Testing` `Component Soldering`
-
-**Software & Tools**
-
-![Skills](https://skillicons.dev/icons?i=matlab,mysql&theme=dark)
-
-`Proteus` `Keil uVision`
-
-<br/>
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=poojasarswat37-sys&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojasarswat37-sys&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=poojasarswat37-sys&show_icons=true&theme=default&hide_border=true&title_color=0ea5e9&icon_color=0ea5e9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojasarswat37-sys&layout=compact&theme=default&hide_border=true&title_color=0ea5e9" width="48%" />
 
-<img src="https://streak-stats.demolab.com?user=poojasarswat37-sys&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" width="70%" />
-
-</div>
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=poojasarswat37-sys&theme=nord&no-frame=true&no-bg=true&margin-w=10" />
-</div>
-
-## 📈 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=poojasarswat37-sys&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff" width="90%" />
 </div>
 
 <br/>
 
-## 🤝 Connect With Me
+## Connect
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pooja-saraswat014)
-[![Email](https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=black)](mailto:poojasarswat37@gmail.com)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer" width="100%"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pooja-saraswat014)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:poojasarswat37@gmail.com)
