@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/Pooja%20Saraswat-7c3aed?style=for-the-badge&labelColor=0ea5e9" height="50" />
+# Pooja Saraswat
 
 ### Electronics & Computer Engineering Student
 **Embedded Systems · IoT · Machine Learning Enthusiast**
