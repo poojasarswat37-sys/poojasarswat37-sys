@@ -1,11 +1,8 @@
 <div align="center">
+<!-- Clean, reliable gradient banner -->
+<img src="https://img.shields.io/badge/Pooja%20Saraswat-Electronics%20%26%20Computer%20Engineering%20Student-7dd3fc?style=for-the-badge&labelColor=0ea5e9" width="100%" height="60px" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=Pooja%20Saraswat&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Electronics%20%26%20Computer%20Engineering%20Student&descAlignY=55&descSize=18" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Embedded+Systems+%7C+IoT+%7C+Hardware+Prototyping;Building+the+Haptic+Glove+for+Deaf-Blind+Communication;Exploring+Data+Science+%26+Machine+Learning;Always+learning%2C+always+building" alt="Typing SVG" />
-</a>
-
+<br/>
 <br/>
 
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=0ea5e9)
@@ -17,25 +14,21 @@
 
 <br/>
 
-## 🧾 Who I Am
+## 🧭 About Me
+
+I am Pooja, an Electronics and Computer Engineering student with a deep fascination for how hardware and intelligence intersect. I don't just want to write firmware; I want to understand how data moves from a physical sensor, through a microcontroller, and into an actionable, intelligent output.
+
+Whether it is debugging hardware circuits, writing Embedded C, or exploring how machine learning can optimize physical systems, I look at engineering through a complete, system-level lens. Beyond the code, what drives me is building tangible things that bridge the gap between human interaction and hardware limitations—like my current work on haptic assistive technology.
+
+---
+
+## 🧾 Overview
 
 ```typescript
 const pooja = {
   title: "Electronics & Computer Engineering Student",
   location: "Ichalkaranji, India",
   education: "B.Tech ECE @ Sharad Institute of Technology (CGPA: 8.8/10.0)",
-  stack: {
-    languages: ["C", "Embedded C", "Python"],
-    hardware: ["Arduino", "8051 Microcontroller", "PCB Debugging", "Circuit Testing"],
-    tools: ["Proteus", "Keil uVision", "MATLAB", "MySQL"],
-    domains: ["Embedded Systems", "IoT", "Digital Electronics"]
-  },
-  launchedProjects: [
-    "Smart Shopping Trolley — RFID-based automated billing system",
-    "Credit Card Fraud Detection — ML model with Scikit-learn",
-    "Laser Security Alarm System — LDR-based intrusion detection",
-    "Water Level Indicator — 8051-based monitoring system"
-  ],
   currentlyBuilding: "Haptic Glove for the Deaf and Blind (Final Year Project)",
   certifications: [
     "NPTEL — Introduction to Machine Learning (2026)",
